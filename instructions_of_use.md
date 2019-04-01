@@ -10,7 +10,7 @@ In most cases, the changed code has been marked with a comment beginning with `/
 Please, note that shaders at the end of the list, with names beginning with **"TEST:"** run **slow** or **very slowly** in a Mali 450 GPU (ODROID-C2).   
 In particular, visualizations with a warning "SLOW!" in the name are totally unusable and are there only for testing purposes.   
 
-There are some exceptions, like 'Spectrometer' that is not in the main section because is not visually appealing, but can be interesting from a technical point of view. Other exceptions include shaders which still are not totally patched for use in ODROID-C2 and/or GLESv2.
+There are some exceptions, like '*Spectrometer by FabriceNeyret2*' that is not in the main section because is not visually appealing, but can be interesting from a technical point of view. Other exceptions include shaders which still are not totally patched for use in ODROID-C2 and/or GLESv2.
 
 TEST Shaders are **not** included in the random mode, unless indicated in the Settings.
 
