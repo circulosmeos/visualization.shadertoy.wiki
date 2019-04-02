@@ -395,3 +395,6 @@ Please, note that shaders with a name beginning with **"TEST:"** run **slow** or
 
 
 ***
+***
+
+This wiki page has been automatically created using these scripts: [https://gist.github.com/circulosmeos/f2aa84c8cf28f695163f2f59b4c32b0c](https://gist.github.com/circulosmeos/f2aa84c8cf28f695163f2f59b4c32b0c)
